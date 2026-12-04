@@ -26,5 +26,6 @@ public class Main {
         
         System.out.println("----Métodos como los del examen de la unidad 2");
         taller.imprimirGraficoCostes(20);
+        System.out.println(taller.getCosteTotalRecursivo());
     }
 }
