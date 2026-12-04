@@ -119,7 +119,7 @@ public class Taller {
                 }
             }
         }
-        return r
+        return res;
     }
 
 	@Override
@@ -138,7 +138,13 @@ public class Taller {
 
 	// TODO 2: imprimir el informe gráfico de reparaciones.
 	public void imprimirGraficoCostes(int eurosPorAsterisco) {
-		throw new UnsupportedOperationException("Pendiente");
+		for (Coche coche : coches) {
+			System.out.print(coche.getMatricula()+"-->");
+			for (int i = 0; i < coche.getCosteReparacion()/eurosPorAsterisco; i++) {
+				System.out.print("*");
+			}
+			System.out.println();
+		}
 	}
 
 	// TODO 3: localizar el primer coche con revisión pendiente.
