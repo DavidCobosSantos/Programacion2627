@@ -107,20 +107,19 @@ public class Taller {
 
 	// UD3: trabajamos con objetos Coche y sus getters.
 	public boolean esCosteCasiCreciente() {
-        int rupturas = 0;
-        boolean res=true;
-        for (int i = 1; i < coches.size(); i++) {
-            if (coches.get(i).getCosteReparacion()
-                    <= coches.get(i - 1).getCosteReparacion()) {
-                rupturas++;
-                if (rupturas == 2) {
-                	res=false;
-                    break;
-                }
-            }
-        }
-        return res;
-    }
+		int rupturas = 0;
+		boolean res = true;
+		for (int i = 1; i < coches.size(); i++) {
+			if (coches.get(i).getCosteReparacion() <= coches.get(i - 1).getCosteReparacion()) {
+				rupturas++;
+				if (rupturas == 2) {
+					res = false;
+					break;
+				}
+			}
+		}
+		return res;
+	}
 
 	@Override
 	public String toString() {
@@ -139,8 +138,8 @@ public class Taller {
 	// TODO 2: imprimir el informe gráfico de reparaciones.
 	public void imprimirGraficoCostes(int eurosPorAsterisco) {
 		for (Coche coche : coches) {
-			System.out.print(coche.getMatricula()+"-->");
-			for (int i = 0; i < coche.getCosteReparacion()/eurosPorAsterisco; i++) {
+			System.out.print(coche.getMatricula() + "-->");
+			for (int i = 0; i < coche.getCosteReparacion() / eurosPorAsterisco; i++) {
 				System.out.print("*");
 			}
 			System.out.println();
@@ -149,7 +148,14 @@ public class Taller {
 
 	// TODO 3: localizar el primer coche con revisión pendiente.
 	public Coche primeroPendienteRevision(int intervalo, int margen) {
-		throw new UnsupportedOperationException("Pendiente");
+		Coche res = null;
+		for (Coche coche : coches) {
+			if (intervalo - (coche.getKilometros() % intervalo) <= margen) {
+				res = coche;
+				break;
+			}
+		}
+		return res;
 	}
 
 	// TODO 4: calcular el presupuesto de forma recursiva.
@@ -167,17 +173,17 @@ public class Taller {
 //		}
 //		return res;
 //	}
-	
+
 	public double getCosteTotalRecursivo() {
-		return auxiliar(coches.size()-1);
+		return auxiliar(coches.size() - 1);
 	}
+
 	private double auxiliar(int i) {
 		Double res;
 		if (i == 0) {
-			res=coches.get(0).getCosteReparacion();
-		}
-		else {
-			res=coches.get(i).getCosteReparacion()+auxiliar(i-1);		
+			res = coches.get(0).getCosteReparacion();
+		} else {
+			res = coches.get(i).getCosteReparacion() + auxiliar(i - 1);
 		}
 		return res;
 	}
