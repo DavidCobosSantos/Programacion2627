@@ -190,11 +190,47 @@ public class Taller {
 
 	// TODO 5: buscar un grupo consecutivo de reparaciones.
 	public int primeraVentanaObjetivo(int longitud, double objetivo) {
-		throw new UnsupportedOperationException("Pendiente");
+		Integer res = -1;
+		Double suma = 0.0;
+		for (int i = 0; i <= coches.size() - longitud; i++) {
+			suma = 0.0;
+			for (int j = 0; j < longitud; j++) {
+				suma += coches.get(i + j).getCosteConIva();
+			}
+			if (suma >= objetivo) {
+				res = i;
+				break;
+			}
+		}
+		return res;
+	}
+	
+	public List<Coche> segundaVentanaObjetivo(int longitud, double objetivo) {
+		Double suma = 0.0;
+		List <Coche> cochesObj = new ArrayList<>(); 
+		for (int i = 0; i <= coches.size() - longitud; i++) {
+			suma = 0.0;
+			for (int j = 0; j < longitud; j++) {
+				suma += coches.get(i + j).getCosteConIva();
+			}
+			if (suma >= objetivo) {
+				cochesObj.add(coches.get(i));
+			}
+		}
+		return cochesObj;
 	}
 
 	// TODO 6: comprobar la alternancia de cargas de trabajo.
 	public boolean alternatesRepairCost(double threshold) {
-		throw new UnsupportedOperationException("Pendiente");
+		Boolean res = true;
+		for (int i = 0; i < coches.size() - 1; i++) {
+			if (coches.get(i).getCosteReparacion() < threshold && coches.get(i + 1).getCosteReparacion() < threshold
+					|| coches.get(i).getCosteReparacion() >= threshold
+							&& coches.get(i + 1).getCosteReparacion() >= threshold) {
+				res = false;
+				break;
+			}
+		}
+		return res;
 	}
 }

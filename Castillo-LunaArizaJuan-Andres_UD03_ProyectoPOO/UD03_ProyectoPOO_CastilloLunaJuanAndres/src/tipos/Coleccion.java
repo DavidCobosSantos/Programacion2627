@@ -163,7 +163,7 @@ public class Coleccion {
 	public Videojuego primeroConMinimoHoras(Integer inicio, Integer fin, Integer minimo) {
 		Videojuego res = null;
 		if (minimo <= obtenerMayorHorasJugadas()) {
-			for (int i = inicio; i <= fin;) {
+			for (int i = inicio; i <= fin; i++) {
 				if (coleccion.get(i).getHorasJugadas() >= minimo) {
 					res = coleccion.get(i);
 					break;
