@@ -58,12 +58,24 @@ public class Ejercicios {
 		Integer contador = 0;
 
 		for (Integer numero : numeros) {
-			if (Utiles.esPrimo(numero)) {
+			if (esPrimo(numero)) {
 				contador++;
 			}
 		}
 
 		return contador;
+	}
+
+	public static Boolean esPrimo(Integer numero) {
+		Boolean res=false;
+		for (int i = 0; i < numero; i++) {
+			
+			if (numero >= 2 && numero % i == 0 ) {
+				res=true;
+				break;
+			}
+		}
+		return res;
 	}
 
 	// 6. Contar los números perfectos mediante la clase Utiles.
@@ -208,12 +220,12 @@ public class Ejercicios {
 
 	// RECURSIVIDAD FIBONACCI
 	public static Long fibonacci(Integer n) {
-		Long res = 0L; //casos base
+		Long res = 0L; // casos base
 		if (n == 0) {
 			res = 0L;
 		} else if (n == 1) {
 			res = 1L;
-		} else {//caso recursivo
+		} else {// caso recursivo
 			res = fibonacci(n - 1) + fibonacci(n - 2);
 		}
 		return res;

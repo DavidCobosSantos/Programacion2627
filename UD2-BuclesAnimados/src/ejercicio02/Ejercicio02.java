@@ -19,7 +19,7 @@ public class Ejercicio02 {
 		Integer columnas = sc.nextInt();
 		for (int i = 0; i < filas; i++) {
 			for (int j = 0; j < columnas; j++) {
-				if (i == 0 || i == filas-1 || j == 0 || j == columnas-1) {
+				if (i == 0 || i == filas-1 || j == 0 || j == columnas-1 || j==columnas/2 || i==filas/2||i==j||i+j==filas-1) {
 					System.out.print("*");
 				} else {
 					System.out.print(" ");
