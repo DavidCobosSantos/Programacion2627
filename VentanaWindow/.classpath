@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-25">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="C:/Users/David.Cobos/.p2/pool/plugins/com.ibm.icu_78.3.0.jar" sourcepath="C:/Users/David.Cobos/.p2/pool/plugins/com.ibm.icu_78.3.0.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/David.Cobos/.p2/pool/plugins/jakarta.annotation-api_3.0.0.jar" sourcepath="C:/Users/David.Cobos/.m2/repository/jakarta/annotation/jakarta.annotation-api/3.0.0/jakarta.annotation-api-3.0.0-sources.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.core.commands_3.13.0.v20260605-1749.jar" sourcepath="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.core.commands_3.13.0.v20260605-1749.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.core.runtime_3.35.0.v20260623-1631.jar" sourcepath="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.core.runtime_3.35.0.v20260623-1631.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.e4.ui.di_1.5.700.v20250917-0901.jar" sourcepath="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.e4.ui.di_1.5.700.v20250917-0901.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.equinox.common_3.21.0.v20260604-1221.jar" sourcepath="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.equinox.common_3.21.0.v20260604-1221.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.equinox.registry_3.12.600.v20250906-0651.jar" sourcepath="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.equinox.registry_3.12.600.v20250906-0651.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.jface_3.40.0.v20260710-0650.jar" sourcepath="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.jface_3.40.0.v20260710-0650.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.jface.text_3.31.100.v20260814-0956.jar" sourcepath="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.jface.text_3.31.100.v20260814-0956.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.osgi_3.24.300.v20260721-1251.jar" sourcepath="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.osgi_3.24.300.v20260721-1251.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.swt.win32.win32.x86_64_3.135.0.v20260819-1952.jar" sourcepath="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.swt.win32.win32.x86_64_3.135.0.v20260819-1952.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.text_3.14.800.v20260815-0849.jar" sourcepath="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.text_3.14.800.v20260815-0849.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.ui.forms_3.14.200.v20260625-1839.jar" sourcepath="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.ui.forms_3.14.200.v20260625-1839.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.ui.workbench_3.140.0.v20260810-1402.jar" sourcepath="C:/Users/David.Cobos/.p2/pool/plugins/org.eclipse.ui.workbench_3.140.0.v20260810-1402.jar">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
